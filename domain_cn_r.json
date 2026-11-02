@@ -24,6 +24,14 @@
                 "sd5eshell.hpccube.com",
                 "tencent.com"
             ]
+        },
+        {
+            "domain_suffix": [
+                "122.gov.cn",
+                "tmri.cn",
+                "anicert.cn",
+                "ctdidcii.cn"
+            ]
         }
     ]
 }
